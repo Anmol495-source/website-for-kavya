@@ -1,0 +1,2 @@
+Put the 21 numbered MP4 files here: 1.mp4, 2.mp4, ... 21.mp4.
+Use the supplied Videos.rar archive; extract it into the project folder, then run prepare-videos.bat.
